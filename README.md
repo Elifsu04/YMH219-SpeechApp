@@ -66,7 +66,9 @@ Gereksinimler: Windows, .NET 10 SDK, hoparlör/kulaklık ve (konuşma tanıma i�
 ## Ekran Görüntüleri
 
 ![Beklemede](screenshots/beklemede.png)
-![Okuma / dinleme sırasında](screenshots/calisirken.png)
+![Okuma sırasında](screenshots/calisirken2.png)
+![Dinleme sırasında](screenshots/calisirken1.png)
+
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
