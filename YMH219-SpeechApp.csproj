@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>SpeechApp</RootNamespace>
+    <AssemblyName>YMH219-SpeechApp</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- .NET (Core) için System.Speech ayrı bir NuGet paketidir; yalnızca Windows'ta çalışır. -->
+    <PackageReference Include="System.Speech" Version="10.0.0" />
+  </ItemGroup>
+
+</Project>

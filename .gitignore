@@ -1,0 +1,14 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Test sırasında kaydedilen metin dosyaları
+konusma_*.txt
+
+# Diğer
+*.log
+Thumbs.db
